@@ -1,0 +1,307 @@
+,Date,Sample,Timepoint,Condition,Gate,Freq. of Parent (%),CV (AmCyan-A),CV (mScar),Mean (AmCyan-A),Mean (mScar),Median (AmCyan-A),Median (mScar),SD (AmCyan-A),SD (mScar)
+20240501_Exp2E_IL4Ra_4hr_M0.fcs,20240501,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP,16.3,58,59,115,466,101,410,66.9,275
+20240501_Exp2E_IL4Ra_4hr_M2.fcs,20240501,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP,12.9,57.4,142,117,545,103,376,66.9,774
+20240501_Exp2E_IL4Ra_4hr_STm.fcs,20240501,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP,13.4,249,56.1,318,704,144,606,791,395
+20240501_Exp2E_IL4Ra_24hr_M0.fcs,20240501,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP,13.2,54.3,64.9,138,410,123,376,74.6,266
+20240501_Exp2E_IL4Ra_24hr_M2.fcs,20240501,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP,14.1,51.2,121,149,593,136,394,76.2,718
+20240501_Exp2E_IL4Ra_24hr_STm.fcs,20240501,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP,21.5,220,126,607,869,225,618,1335,1098
+20240512_Exp2E_IL4Ra_4hr_M0.fcs,20240512,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP,29.1,59.5,53.1,128,383,112,345,76.2,203
+20240512_Exp2E_IL4Ra_4hr_M2.fcs,20240512,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP,24.4,60.4,294,128,507,112,378,77.3,1491
+20240512_Exp2E_IL4Ra_4hr_STm.fcs,20240512,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP,42.9,176,44,567,368,238,338,996,162
+20240512_Exp2E_IL4Ra_24hr_M0.fcs,20240512,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP,61.3,65.5,52.8,139,310,121,286,90.7,163
+20240512_Exp2E_IL4Ra_24hr_M2.fcs,20240512,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP,15.4,56.3,174,137,841,122,462,77.4,1462
+20240512_Exp2E_IL4Ra_24hr_STm.fcs,20240512,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP,64.1,189,118,1535,1088,271,630,2903,1285
+Macrophages_IL4Ra_4hr_M0.fcs,20240127,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP,97.9,61.4,121,121,270,104,227,74,326
+Macrophages_IL4Ra_4hr_M2.fcs,20240127,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP,39.4,60.9,111,124,393,107,232,75.3,435
+Macrophages_IL4Ra_4hr_STm.fcs,20240127,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP,32.6,335,242,285,375,128,333,955,910
+Macrophages_IL4Ra_24hr_M0.fcs,20240127,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP,34.3,62.9,60.7,109,314,94.2,282,68.5,191
+Macrophages_IL4Ra_24hr_M2.fcs,20240127,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP,49.3,51.9,285,126,438,114,232,65.4,1247
+Macrophages_IL4Ra_24hr_STm.fcs,20240127,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP,31.8,296,237,888,501,148,364,2631,1187
+20240501_Exp2E_IL4Ra_4hr_M0.fcs,20240501,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/IL4Ra Above M0,0.12,33.1,105,247,2561,243,1841,0,2695
+20240501_Exp2E_IL4Ra_4hr_M2.fcs,20240501,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Above M0,3.85,0,0,0,0,172,2081,77.4,3041
+20240501_Exp2E_IL4Ra_4hr_STm.fcs,20240501,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/IL4Ra Above M0,2.35,0,0,468,2029,285,1909,811,634
+20240501_Exp2E_IL4Ra_24hr_M0.fcs,20240501,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/IL4Ra Above M0,0.018,0,0,200,10088,189,5425,90.6,10823
+20240501_Exp2E_IL4Ra_24hr_M2.fcs,20240501,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Above M0,5.74,48.6,45.7,178,2953,166,2527,86.4,1350
+20240501_Exp2E_IL4Ra_24hr_STm.fcs,20240501,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/IL4Ra Above M0,8.04,129,72.2,2103,3472,1338,2793,2723,2506
+20240512_Exp2E_IL4Ra_4hr_M0.fcs,20240512,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/IL4Ra Above M0,0.16,0,98.8,299,1650,275,1360,126,1631
+20240512_Exp2E_IL4Ra_4hr_M2.fcs,20240512,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Above M0,4.93,0,346,209,1869,200,1559,0,6469
+20240512_Exp2E_IL4Ra_4hr_STm.fcs,20240512,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/IL4Ra Above M0,0.057,0,0,0,0,340,1395,484,527
+20240512_Exp2E_IL4Ra_24hr_M0.fcs,20240512,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/IL4Ra Above M0,0.032,0,0,0,0,212,1680,1925,3832
+20240512_Exp2E_IL4Ra_24hr_M2.fcs,20240512,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Above M0,17.5,0,0,164,2596,149,2163,81.8,2854
+20240512_Exp2E_IL4Ra_24hr_STm.fcs,20240512,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/IL4Ra Above M0,19.2,94.6,51.9,4268,3203,3130,2848,4039,1664
+Macrophages_IL4Ra_4hr_M0.fcs,20240127,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/IL4Ra Above M0,0.1,0,0,172,3149,162,1648,74.3,8265
+Macrophages_IL4Ra_4hr_M2.fcs,20240127,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Above M0,3.32,0,0,0,0,159,0,0,0
+Macrophages_IL4Ra_4hr_STm.fcs,20240127,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/IL4Ra Above M0,0.16,0,0,1071,4488,219,1756,2853,22125
+Macrophages_IL4Ra_24hr_M0.fcs,20240127,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/IL4Ra Above M0,0.032,0,93.9,249,3724,275,1883,103,3496
+Macrophages_IL4Ra_24hr_M2.fcs,20240127,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Above M0,5.85,0,188,155,2450,142,2086,79.9,4598
+Macrophages_IL4Ra_24hr_STm.fcs,20240127,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/IL4Ra Above M0,3.69,105,177,6064,3097,4053,2563,6385,5477
+20240501_Exp2E_IL4Ra_4hr_M0.fcs,20240501,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/IL4Ra Above M0/STm+ ,0,0,0,0,0,0,0,0,0
+20240501_Exp2E_IL4Ra_4hr_M2.fcs,20240501,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Above M0/STm+ ,0.08,0,0,0,0,500,2086,26.5,62.8
+20240501_Exp2E_IL4Ra_4hr_STm.fcs,20240501,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/IL4Ra Above M0/STm+ ,24.5,0,0,1119,2017,740,1904,1449,507
+20240501_Exp2E_IL4Ra_24hr_M0.fcs,20240501,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/IL4Ra Above M0/STm+ ,0,0,0,0,0,0,0,0,0
+20240501_Exp2E_IL4Ra_24hr_M2.fcs,20240501,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Above M0/STm+ ,0.38,0,121,739,3626,558,2224,530,4389
+20240501_Exp2E_IL4Ra_24hr_STm.fcs,20240501,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/IL4Ra Above M0/STm+ ,79.4,0,51.5,2582,3734,1751,3156,2867,1921
+20240512_Exp2E_IL4Ra_4hr_M0.fcs,20240512,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/IL4Ra Above M0/STm+ ,6.54,0,21.4,630,1512,575,1360,173,323
+20240512_Exp2E_IL4Ra_4hr_M2.fcs,20240512,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Above M0/STm+ ,1.06,0,475,588,9379,550,1550,136,44536
+20240512_Exp2E_IL4Ra_4hr_STm.fcs,20240512,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/IL4Ra Above M0/STm+ ,29.7,0,0,0,0,783,1312,595,108
+20240512_Exp2E_IL4Ra_24hr_M0.fcs,20240512,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/IL4Ra Above M0/STm+ ,28.6,0,0,0,0,603,1379,3456,6722
+20240512_Exp2E_IL4Ra_24hr_M2.fcs,20240512,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Above M0/STm+ ,0.6,23.4,445,569,7046,530,2785,133,31362
+20240512_Exp2E_IL4Ra_24hr_STm.fcs,20240512,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/IL4Ra Above M0/STm+ ,95.4,90.6,50.9,4458,3268,3336,2928,4038,1662
+Macrophages_IL4Ra_4hr_M0.fcs,20240127,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/IL4Ra Above M0/STm+ ,0,0,0,0,0,0,0,0,0
+Macrophages_IL4Ra_4hr_M2.fcs,20240127,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Above M0/STm+ ,0.56,0,0,617,1902,564,1888,184,280
+Macrophages_IL4Ra_4hr_STm.fcs,20240127,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/IL4Ra Above M0/STm+ ,19.4,109,59.5,4700,2304,1294,1888,5145,1370
+Macrophages_IL4Ra_24hr_M0.fcs,20240127,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/IL4Ra Above M0/STm+ ,0,0,0,0,0,0,0,0,0
+Macrophages_IL4Ra_24hr_M2.fcs,20240127,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Above M0/STm+ ,0.29,0,0,708,25909,564,2193,405,78112
+Macrophages_IL4Ra_24hr_STm.fcs,20240127,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/IL4Ra Above M0/STm+ ,93.3,98.8,178,6485,3178,4405,2664,6408,5660
+20240501_Exp2E_IL4Ra_4hr_M0.fcs,20240501,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/IL4Ra Above M0/STm- ,100,0,0,0,0,243,1841,81.8,2695
+20240501_Exp2E_IL4Ra_4hr_M2.fcs,20240501,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Above M0/STm- ,99.9,0,0,179,2355,172,2081,76.8,3042
+20240501_Exp2E_IL4Ra_4hr_STm.fcs,20240501,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/IL4Ra Above M0/STm- ,75.3,0,33,256,2033,246,1909,88.3,672
+20240501_Exp2E_IL4Ra_24hr_M0.fcs,20240501,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/IL4Ra Above M0/STm- ,100,0,107,200,10088,189,5425,90.6,10823
+20240501_Exp2E_IL4Ra_24hr_M2.fcs,20240501,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Above M0/STm- ,99.6,0,45,176,2951,166,2527,72.9,1327
+20240501_Exp2E_IL4Ra_24hr_STm.fcs,20240501,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/IL4Ra Above M0/STm- ,20.5,0,158,254,2461,240,2012,109,3880
+20240512_Exp2E_IL4Ra_4hr_M0.fcs,20240512,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/IL4Ra Above M0/STm- ,92.5,0,102,274,1664,269,1364,81.4,1693
+20240512_Exp2E_IL4Ra_4hr_M2.fcs,20240512,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Above M0/STm- ,98.9,0,0,205,1788,199,1559,0,4585
+20240512_Exp2E_IL4Ra_4hr_STm.fcs,20240512,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/IL4Ra Above M0/STm- ,70.3,0,0,0,0,272,1422,109,606
+20240512_Exp2E_IL4Ra_24hr_M0.fcs,20240512,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/IL4Ra Above M0/STm- ,71.4,0,0,0,0,176,1680,94.2,1248
+20240512_Exp2E_IL4Ra_24hr_M2.fcs,20240512,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Above M0/STm- ,99.3,0,58.5,162,2570,149,2163,74.6,1504
+20240512_Exp2E_IL4Ra_24hr_STm.fcs,20240512,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/IL4Ra Above M0/STm- ,4.53,0,52.2,299,1844,290,1487,103,963
+Macrophages_IL4Ra_4hr_M0.fcs,20240127,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/IL4Ra Above M0/STm- ,100,0,0,172,3149,162,1648,74.3,8265
+Macrophages_IL4Ra_4hr_M2.fcs,20240127,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Above M0/STm- ,99.4,0,0,171,1987,158,1811,80.3,769
+Macrophages_IL4Ra_4hr_STm.fcs,20240127,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/IL4Ra Above M0/STm- ,80.6,46.5,491,197,5014,194,1727,91.7,24638
+Macrophages_IL4Ra_24hr_M0.fcs,20240127,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/IL4Ra Above M0/STm- ,100,41.2,93.9,249,3724,275,1883,103,3496
+Macrophages_IL4Ra_24hr_M2.fcs,20240127,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Above M0/STm- ,99.7,46.4,78.6,154,2382,142,2086,71.3,1871
+Macrophages_IL4Ra_24hr_STm.fcs,20240127,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/IL4Ra Above M0/STm- ,6.68,43.1,29.8,224,1974,203,1791,96.3,589
+20240501_Exp2E_IL4Ra_4hr_M0.fcs,20240501,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/IL4Ra Below M0,99.9,0,0,0,0,101,410,66.7,249
+20240501_Exp2E_IL4Ra_4hr_M2.fcs,20240501,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Below M0,96.1,0,0,114,472,101,362,65.2,341
+20240501_Exp2E_IL4Ra_4hr_STm.fcs,20240501,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/IL4Ra Below M0,97.6,0,48.5,314,672,141,598,790,326
+20240501_Exp2E_IL4Ra_24hr_M0.fcs,20240501,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/IL4Ra Below M0,100,0,45,137,408,123,376,74.6,184
+20240501_Exp2E_IL4Ra_24hr_M2.fcs,20240501,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Below M0,94.3,51.1,61.4,147,449,134,380,75.2,276
+20240501_Exp2E_IL4Ra_24hr_STm.fcs,20240501,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/IL4Ra Below M0,91.9,0,53.5,476,641,207,581,1038,343
+20240512_Exp2E_IL4Ra_4hr_M0.fcs,20240512,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/IL4Ra Below M0,99.9,0,48.8,128,381,112,345,75.8,186
+20240512_Exp2E_IL4Ra_4hr_M2.fcs,20240512,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Below M0,95.2,0,0,124,437,109,363,74.3,262
+20240512_Exp2E_IL4Ra_4hr_STm.fcs,20240512,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/IL4Ra Below M0,99.9,176,43.3,0,0,238,338,996,159
+20240512_Exp2E_IL4Ra_24hr_M0.fcs,20240512,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/IL4Ra Below M0,100,0,0,138,309,121,286,83.6,141
+20240512_Exp2E_IL4Ra_24hr_M2.fcs,20240512,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Below M0,82.6,57.1,54.4,132,470,117,403,75.2,256
+20240512_Exp2E_IL4Ra_24hr_STm.fcs,20240512,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/IL4Ra Below M0,80.9,0,43.6,887,585,196,547,2087,255
+Macrophages_IL4Ra_4hr_M0.fcs,20240127,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/IL4Ra Below M0,99.9,0,0,121,267,104,227,74,169
+Macrophages_IL4Ra_4hr_M2.fcs,20240127,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Below M0,96.7,0,86.3,122,338,106,224,74.2,292
+Macrophages_IL4Ra_4hr_STm.fcs,20240127,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/IL4Ra Below M0,99.8,0,0,284,369,128,333,949,180
+Macrophages_IL4Ra_24hr_M0.fcs,20240127,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/IL4Ra Below M0,100,0,0,109,313,94.2,282,68.5,170
+Macrophages_IL4Ra_24hr_M2.fcs,20240127,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Below M0,94.1,51.5,84.8,124,313,113,222,64,265
+Macrophages_IL4Ra_24hr_STm.fcs,20240127,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/IL4Ra Below M0,96.3,310,53.7,690,401,142,355,2136,215
+20240501_Exp2E_IL4Ra_4hr_M0.fcs,20240501,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/IL4Ra Below M0/STm+,0.062,0,0,0,750,538,732,79.9,283
+20240501_Exp2E_IL4Ra_4hr_M2.fcs,20240501,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Below M0/STm+,0.042,0,37.2,627,696,564,630,140,259
+20240501_Exp2E_IL4Ra_4hr_STm.fcs,20240501,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/IL4Ra Below M0/STm+,13.5,0,46.9,1363,757,818,687,1811,355
+20240501_Exp2E_IL4Ra_24hr_M0.fcs,20240501,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/IL4Ra Below M0/STm+,0.14,27.3,31.8,574,728,528,668,157,231
+20240501_Exp2E_IL4Ra_24hr_M2.fcs,20240501,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Below M0/STm+,0.25,0,33.3,578,665,544,609,105,222
+20240501_Exp2E_IL4Ra_24hr_STm.fcs,20240501,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/IL4Ra Below M0/STm+,22.5,0,41.5,1475,822,877,770,1862,341
+20240512_Exp2E_IL4Ra_4hr_M0.fcs,20240512,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/IL4Ra Below M0/STm+,0.25,0,26.4,560,769,541,749,73.3,203
+20240512_Exp2E_IL4Ra_4hr_M2.fcs,20240512,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Below M0/STm+,0.24,15.6,0,573,776,559,744,89.1,218
+20240512_Exp2E_IL4Ra_4hr_STm.fcs,20240512,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/IL4Ra Below M0/STm+,30.1,0,0,0,0,983,361,1467,167
+20240512_Exp2E_IL4Ra_24hr_M0.fcs,20240512,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/IL4Ra Below M0/STm+,0.45,28.6,23.6,579,606,542,594,166,143
+20240512_Exp2E_IL4Ra_24hr_M2.fcs,20240512,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Below M0/STm+,0.3,23.1,28.5,569,695,538,661,131,198
+20240512_Exp2E_IL4Ra_24hr_STm.fcs,20240512,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/IL4Ra Below M0/STm+,27.8,0,36.4,2752,735,1625,726,3286,268
+Macrophages_IL4Ra_4hr_M0.fcs,20240127,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/IL4Ra Below M0/STm+,0.23,15.2,0,565,507,538,464,85.7,170
+Macrophages_IL4Ra_4hr_M2.fcs,20240127,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Below M0/STm+,0.22,0,0,568,542,533,462,108,267
+Macrophages_IL4Ra_4hr_STm.fcs,20240127,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/IL4Ra Below M0/STm+,8.29,0,0,1829,383,814,341,2856,187
+Macrophages_IL4Ra_24hr_M0.fcs,20240127,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/IL4Ra Below M0/STm+,0.1,0,32.2,568,553,542,545,89.3,178
+Macrophages_IL4Ra_24hr_M2.fcs,20240127,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Below M0/STm+,0.087,32.1,49.4,584,654,539,519,187,323
+Macrophages_IL4Ra_24hr_STm.fcs,20240127,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/IL4Ra Below M0/STm+,18.4,134,52.9,3119,523,1657,453,4184,276
+20240501_Exp2E_IL4Ra_4hr_M0.fcs,20240501,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/IL4Ra Below M0/STm-,99.9,0,0,0,463,101,409,65.8,249
+20240501_Exp2E_IL4Ra_4hr_M2.fcs,20240501,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Below M0/STm-,100,0,72.3,114,472,101,362,64.3,341
+20240501_Exp2E_IL4Ra_4hr_STm.fcs,20240501,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/IL4Ra Below M0/STm-,86.4,68.4,48.5,149,658,121,586,102,319
+20240501_Exp2E_IL4Ra_24hr_M0.fcs,20240501,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/IL4Ra Below M0/STm-,99.8,53,44.9,137,408,123,376,72.5,183
+20240501_Exp2E_IL4Ra_24hr_M2.fcs,20240501,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Below M0/STm-,99.7,49.3,61.4,146,449,133,379,71.9,276
+20240501_Exp2E_IL4Ra_24hr_STm.fcs,20240501,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/IL4Ra Below M0/STm-,77.4,0,55.3,186,588,161,532,108,325
+20240512_Exp2E_IL4Ra_4hr_M0.fcs,20240512,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/IL4Ra Below M0/STm-,99.7,0,48.6,127,380,111,344,72.7,185
+20240512_Exp2E_IL4Ra_4hr_M2.fcs,20240512,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Below M0/STm-,99.8,0,0,0,0,109,363,71,262
+20240512_Exp2E_IL4Ra_4hr_STm.fcs,20240512,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/IL4Ra Below M0/STm-,69.8,0,0,0,0,161,331,112,154
+20240512_Exp2E_IL4Ra_24hr_M0.fcs,20240512,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/IL4Ra Below M0/STm-,99.5,56.8,0,136,307,121,286,77.4,139
+20240512_Exp2E_IL4Ra_24hr_M2.fcs,20240512,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Below M0/STm-,99.7,0,54.5,130,469,117,403,70.9,255
+20240512_Exp2E_IL4Ra_24hr_STm.fcs,20240512,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/IL4Ra Below M0/STm-,72.1,0,42.6,167,527,144,493,98.6,225
+Macrophages_IL4Ra_4hr_M0.fcs,20240127,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/IL4Ra Below M0/STm-,99.8,0,0,120,266,104,227,70.8,168
+Macrophages_IL4Ra_4hr_M2.fcs,20240127,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Below M0/STm-,99.8,0,0,121,338,106,224,71,292
+Macrophages_IL4Ra_4hr_STm.fcs,20240127,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/IL4Ra Below M0/STm-,91.7,0,0,0,367,118,332,96.8,179
+Macrophages_IL4Ra_24hr_M0.fcs,20240127,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/IL4Ra Below M0/STm-,99.9,61.7,54.2,108,313,94.2,282,66.8,169
+Macrophages_IL4Ra_24hr_M2.fcs,20240127,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/IL4Ra Below M0/STm-,99.9,50.3,84.8,124,312,113,222,62.3,265
+Macrophages_IL4Ra_24hr_STm.fcs,20240127,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/IL4Ra Below M0/STm-,81.5,64.8,50.4,142,374,118,336,91.7,188
+20240501_Exp2E_IL4Ra_4hr_M0.fcs,20240501,IL4Ra,4hr,Untreated,"Macrophages/DownsampleDP/Q1: AmCyan-A- , mScar+",0.32,29.2,88,250,1923,250,1620,73.1,1693
+20240501_Exp2E_IL4Ra_4hr_M2.fcs,20240501,IL4Ra,4hr,IL-4+IL-10,"Macrophages/DownsampleDP/Q1: AmCyan-A- , mScar+",5.64,43.7,120,174,2108,167,1877,76.1,2540
+20240501_Exp2E_IL4Ra_4hr_STm.fcs,20240501,IL4Ra,4hr,MOI10,"Macrophages/DownsampleDP/Q1: AmCyan-A- , mScar+",3.81,37.8,28.7,253,1791,239,1685,95.6,514
+20240501_Exp2E_IL4Ra_24hr_M0.fcs,20240501,IL4Ra,24hr,Untreated,"Macrophages/DownsampleDP/Q1: AmCyan-A- , mScar+",0.034,36.3,144,222,6210,240,1713,80.8,8959
+20240501_Exp2E_IL4Ra_24hr_M2.fcs,20240501,IL4Ra,24hr,IL-4+IL-10,"Macrophages/DownsampleDP/Q1: AmCyan-A- , mScar+",6.97,42.2,49.2,174,2708,164,2306,73.2,1333
+20240501_Exp2E_IL4Ra_24hr_STm.fcs,20240501,IL4Ra,24hr,MOI10,"Macrophages/DownsampleDP/Q1: AmCyan-A- , mScar+",2.92,44.7,141,258,2099,242,1771,115,2953
+20240512_Exp2E_IL4Ra_4hr_M0.fcs,20240512,IL4Ra,4hr,Untreated,"Macrophages/DownsampleDP/Q1: AmCyan-A- , mScar+",0.042,32.5,124,273,2522,253,1598,88.6,3121
+20240512_Exp2E_IL4Ra_4hr_M2.fcs,20240512,IL4Ra,4hr,IL-4+IL-10,"Macrophages/DownsampleDP/Q1: AmCyan-A- , mScar+",3.03,38.4,283,213,2047,207,1766,81.7,5797
+20240512_Exp2E_IL4Ra_4hr_STm.fcs,20240512,IL4Ra,4hr,MOI10,"Macrophages/DownsampleDP/Q1: AmCyan-A- , mScar+",0.02,45.4,37.4,275,1979,228,1727,125,740
+20240512_Exp2E_IL4Ra_24hr_M0.fcs,20240512,IL4Ra,24hr,Untreated,"Macrophages/DownsampleDP/Q1: AmCyan-A- , mScar+",0.014,72.8,56.9,122,2539,136,2035,89.1,1445
+20240512_Exp2E_IL4Ra_24hr_M2.fcs,20240512,IL4Ra,24hr,IL-4+IL-10,"Macrophages/DownsampleDP/Q1: AmCyan-A- , mScar+",15,46.9,55.5,164,2766,152,2358,77,1535
+20240512_Exp2E_IL4Ra_24hr_STm.fcs,20240512,IL4Ra,24hr,MOI10,"Macrophages/DownsampleDP/Q1: AmCyan-A- , mScar+",0.5,34.2,50.3,329,2274,340,1862,113,1143
+Macrophages_IL4Ra_4hr_M0.fcs,20240127,IL4Ra,4hr,Untreated,"Macrophages/DownsampleDP/Q1: AmCyan-A- , mScar+",0.1,43.2,262,172,3149,162,1648,74.3,8265
+Macrophages_IL4Ra_4hr_M2.fcs,20240127,IL4Ra,4hr,IL-4+IL-10,"Macrophages/DownsampleDP/Q1: AmCyan-A- , mScar+",3.31,47.6,38.7,171,1985,158,1811,81.5,768
+Macrophages_IL4Ra_4hr_STm.fcs,20240127,IL4Ra,4hr,MOI10,"Macrophages/DownsampleDP/Q1: AmCyan-A- , mScar+",0.13,46.6,493,196,4972,194,1713,91.5,24493
+Macrophages_IL4Ra_24hr_M0.fcs,20240127,IL4Ra,24hr,Untreated,"Macrophages/DownsampleDP/Q1: AmCyan-A- , mScar+",0.032,41.2,93.9,249,3724,275,1883,103,3496
+Macrophages_IL4Ra_24hr_M2.fcs,20240127,IL4Ra,24hr,IL-4+IL-10,"Macrophages/DownsampleDP/Q1: AmCyan-A- , mScar+",5.85,46.6,78.6,154,2380,142,2086,71.5,1870
+Macrophages_IL4Ra_24hr_STm.fcs,20240127,IL4Ra,24hr,MOI10,"Macrophages/DownsampleDP/Q1: AmCyan-A- , mScar+",0.26,47.1,32.4,238,1998,209,1796,112,647
+20240501_Exp2E_IL4Ra_4hr_M0.fcs,20240501,IL4Ra,4hr,Untreated,"Macrophages/DownsampleDP/Q2: AmCyan-A+ , mScar+ ",0,0,0,0,0,0,0,0,0
+20240501_Exp2E_IL4Ra_4hr_M2.fcs,20240501,IL4Ra,4hr,IL-4+IL-10,"Macrophages/DownsampleDP/Q2: AmCyan-A+ , mScar+ ",1.54E-3,0,0,538,2175,538,2175,0,0
+20240501_Exp2E_IL4Ra_4hr_STm.fcs,20240501,IL4Ra,4hr,MOI10,"Macrophages/DownsampleDP/Q2: AmCyan-A+ , mScar+ ",1.08,130,24.1,1220,1798,814,1699,1581,433
+20240501_Exp2E_IL4Ra_24hr_M0.fcs,20240501,IL4Ra,24hr,Untreated,"Macrophages/DownsampleDP/Q2: AmCyan-A+ , mScar+ ",1.54E-3,0,0,523,1648,523,1648,0,0
+20240501_Exp2E_IL4Ra_24hr_M2.fcs,20240501,IL4Ra,24hr,IL-4+IL-10,"Macrophages/DownsampleDP/Q2: AmCyan-A+ , mScar+ ",0.02,69.8,33.4,774,2392,639,2224,541,799
+20240501_Exp2E_IL4Ra_24hr_STm.fcs,20240501,IL4Ra,24hr,MOI10,"Macrophages/DownsampleDP/Q2: AmCyan-A+ , mScar+ ",7.43,114,56.6,2476,3420,1643,2801,2833,1936
+20240512_Exp2E_IL4Ra_4hr_M0.fcs,20240512,IL4Ra,4hr,Untreated,"Macrophages/DownsampleDP/Q2: AmCyan-A+ , mScar+ ",4.62E-3,14.4,22.4,594,1756,575,1589,85.5,393
+20240512_Exp2E_IL4Ra_4hr_M2.fcs,20240512,IL4Ra,4hr,IL-4+IL-10,"Macrophages/DownsampleDP/Q2: AmCyan-A+ , mScar+ ",0.023,27.8,348,648,19263,583,1952,180,66992
+20240512_Exp2E_IL4Ra_4hr_STm.fcs,20240512,IL4Ra,4hr,MOI10,"Macrophages/DownsampleDP/Q2: AmCyan-A+ , mScar+ ",1.54E-3,0,0,2397,1594,2397,1594,0,0
+20240512_Exp2E_IL4Ra_24hr_M0.fcs,20240512,IL4Ra,24hr,Untreated,"Macrophages/DownsampleDP/Q2: AmCyan-A+ , mScar+ ",4.62E-3,144,86.2,3391,9343,608,7323,4896,8053
+20240512_Exp2E_IL4Ra_24hr_M2.fcs,20240512,IL4Ra,24hr,IL-4+IL-10,"Macrophages/DownsampleDP/Q2: AmCyan-A+ , mScar+ ",0.06,25.5,412,620,10033,583,2977,158,41363
+20240512_Exp2E_IL4Ra_24hr_STm.fcs,20240512,IL4Ra,24hr,MOI10,"Macrophages/DownsampleDP/Q2: AmCyan-A+ , mScar+ ",16.6,88.7,46.9,4546,3464,3440,3121,4030,1625
+Macrophages_IL4Ra_4hr_M0.fcs,20240127,IL4Ra,4hr,Untreated,"Macrophages/DownsampleDP/Q2: AmCyan-A+ , mScar+ ",0,0,0,0,0,0,0,0,0
+Macrophages_IL4Ra_4hr_M2.fcs,20240127,IL4Ra,4hr,IL-4+IL-10,"Macrophages/DownsampleDP/Q2: AmCyan-A+ , mScar+ ",0.014,30.1,14.8,657,1916,577,1946,198,284
+Macrophages_IL4Ra_4hr_STm.fcs,20240127,IL4Ra,4hr,MOI10,"Macrophages/DownsampleDP/Q2: AmCyan-A+ , mScar+ ",0.031,109,59.5,4700,2304,1294,1888,5145,1370
+Macrophages_IL4Ra_24hr_M0.fcs,20240127,IL4Ra,24hr,Untreated,"Macrophages/DownsampleDP/Q2: AmCyan-A+ , mScar+ ",0,0,0,0,0,0,0,0,0
+Macrophages_IL4Ra_24hr_M2.fcs,20240127,IL4Ra,24hr,IL-4+IL-10,"Macrophages/DownsampleDP/Q2: AmCyan-A+ , mScar+ ",0.015,57.8,290,728,28257,564,2121,421,81927
+Macrophages_IL4Ra_24hr_STm.fcs,20240127,IL4Ra,24hr,MOI10,"Macrophages/DownsampleDP/Q2: AmCyan-A+ , mScar+ ",3.43,98.5,178,6505,3180,4429,2664,6409,5668
+20240501_Exp2E_IL4Ra_4hr_M0.fcs,20240501,IL4Ra,4hr,Untreated,"Macrophages/DownsampleDP/Q3: AmCyan-A+ , mScar-",0.045,13.9,31.6,587,701,553,726,81.6,222
+20240501_Exp2E_IL4Ra_4hr_M2.fcs,20240501,IL4Ra,4hr,IL-4+IL-10,"Macrophages/DownsampleDP/Q3: AmCyan-A+ , mScar-",0.035,21.7,36.5,645,700,570,630,140,255
+20240501_Exp2E_IL4Ra_4hr_STm.fcs,20240501,IL4Ra,4hr,MOI10,"Macrophages/DownsampleDP/Q3: AmCyan-A+ , mScar-",11.7,130,44,1435,719,863,666,1869,317
+20240501_Exp2E_IL4Ra_24hr_M0.fcs,20240501,IL4Ra,24hr,Untreated,"Macrophages/DownsampleDP/Q3: AmCyan-A+ , mScar-",0.095,29.4,29.3,615,741,561,668,181,217
+20240501_Exp2E_IL4Ra_24hr_M2.fcs,20240501,IL4Ra,24hr,IL-4+IL-10,"Macrophages/DownsampleDP/Q3: AmCyan-A+ , mScar-",0.16,17.6,28.6,614,662,572,613,108,189
+20240501_Exp2E_IL4Ra_24hr_STm.fcs,20240501,IL4Ra,24hr,MOI10,"Macrophages/DownsampleDP/Q3: AmCyan-A+ , mScar-",18.4,122,38.2,1523,783,917,749,1862,299
+20240512_Exp2E_IL4Ra_4hr_M0.fcs,20240512,IL4Ra,4hr,Untreated,"Macrophages/DownsampleDP/Q3: AmCyan-A+ , mScar-",0.19,13.7,26.9,586,803,561,785,80.4,216
+20240512_Exp2E_IL4Ra_4hr_M2.fcs,20240512,IL4Ra,4hr,IL-4+IL-10,"Macrophages/DownsampleDP/Q3: AmCyan-A+ , mScar-",0.19,14.7,30.3,594,833,575,787,87.1,253
+20240512_Exp2E_IL4Ra_4hr_STm.fcs,20240512,IL4Ra,4hr,MOI10,"Macrophages/DownsampleDP/Q3: AmCyan-A+ , mScar-",28.7,99.5,42.9,1493,390,1025,360,1487,167
+20240512_Exp2E_IL4Ra_24hr_M0.fcs,20240512,IL4Ra,24hr,Untreated,"Macrophages/DownsampleDP/Q3: AmCyan-A+ , mScar-",0.32,30.2,27,613,631,572,613,185,170
+20240512_Exp2E_IL4Ra_24hr_M2.fcs,20240512,IL4Ra,24hr,IL-4+IL-10,"Macrophages/DownsampleDP/Q3: AmCyan-A+ , mScar-",0.17,24.3,31.5,601,713,558,661,146,224
+20240512_Exp2E_IL4Ra_24hr_STm.fcs,20240512,IL4Ra,24hr,MOI10,"Macrophages/DownsampleDP/Q3: AmCyan-A+ , mScar-",23.5,117,39,2878,779,1742,757,3377,304
+Macrophages_IL4Ra_4hr_M0.fcs,20240127,IL4Ra,4hr,Untreated,"Macrophages/DownsampleDP/Q3: AmCyan-A+ , mScar-",0.17,14.7,32.7,591,501,564,462,86.9,164
+Macrophages_IL4Ra_4hr_M2.fcs,20240127,IL4Ra,4hr,IL-4+IL-10,"Macrophages/DownsampleDP/Q3: AmCyan-A+ , mScar-",0.14,19.3,47.8,601,538,565,463,116,257
+Macrophages_IL4Ra_4hr_STm.fcs,20240127,IL4Ra,4hr,MOI10,"Macrophages/DownsampleDP/Q3: AmCyan-A+ , mScar-",7.66,152,49.1,1936,383,863,341,2942,188
+Macrophages_IL4Ra_24hr_M0.fcs,20240127,IL4Ra,24hr,Untreated,"Macrophages/DownsampleDP/Q3: AmCyan-A+ , mScar-",0.082,15.4,29.3,588,570,567,553,90.9,167
+Macrophages_IL4Ra_24hr_M2.fcs,20240127,IL4Ra,24hr,IL-4+IL-10,"Macrophages/DownsampleDP/Q3: AmCyan-A+ , mScar-",0.062,34,50.7,613,633,558,505,208,321
+Macrophages_IL4Ra_24hr_STm.fcs,20240127,IL4Ra,24hr,MOI10,"Macrophages/DownsampleDP/Q3: AmCyan-A+ , mScar-",17.2,132,52.9,3206,525,1727,455,4225,278
+20240501_Exp2E_IL4Ra_4hr_M0.fcs,20240501,IL4Ra,4hr,Untreated,"Macrophages/DownsampleDP/Q4: AmCyan-A- , mScar-",99.6,57.3,53,115,461,101,409,65.7,244
+20240501_Exp2E_IL4Ra_4hr_M2.fcs,20240501,IL4Ra,4hr,IL-4+IL-10,"Macrophages/DownsampleDP/Q4: AmCyan-A- , mScar-",94.3,56.6,68.4,113,451,99.9,356,63.8,309
+20240501_Exp2E_IL4Ra_4hr_STm.fcs,20240501,IL4Ra,4hr,MOI10,"Macrophages/DownsampleDP/Q4: AmCyan-A- , mScar-",83.4,71.1,45.5,151,638,120,578,108,290
+20240501_Exp2E_IL4Ra_24hr_M0.fcs,20240501,IL4Ra,24hr,Untreated,"Macrophages/DownsampleDP/Q4: AmCyan-A- , mScar-",99.9,53.3,44.8,137,408,123,376,73,183
+20240501_Exp2E_IL4Ra_24hr_M2.fcs,20240501,IL4Ra,24hr,IL-4+IL-10,"Macrophages/DownsampleDP/Q4: AmCyan-A- , mScar-",92.8,49.7,56.3,146,434,133,377,72.5,244
+20240501_Exp2E_IL4Ra_24hr_STm.fcs,20240501,IL4Ra,24hr,MOI10,"Macrophages/DownsampleDP/Q4: AmCyan-A- , mScar-",71.3,60.1,52.6,191,575,162,529,115,302
+20240512_Exp2E_IL4Ra_4hr_M0.fcs,20240512,IL4Ra,4hr,Untreated,"Macrophages/DownsampleDP/Q4: AmCyan-A- , mScar-",99.8,57.7,49.1,127,381,111,345,73.4,187
+20240512_Exp2E_IL4Ra_4hr_M2.fcs,20240512,IL4Ra,4hr,IL-4+IL-10,"Macrophages/DownsampleDP/Q4: AmCyan-A- , mScar-",96.8,58.1,63.3,124,453,109,368,72.2,287
+20240512_Exp2E_IL4Ra_4hr_STm.fcs,20240512,IL4Ra,4hr,MOI10,"Macrophages/DownsampleDP/Q4: AmCyan-A- , mScar-",71.3,61.7,43.4,193,358,164,332,119,155
+20240512_Exp2E_IL4Ra_24hr_M0.fcs,20240512,IL4Ra,24hr,Untreated,"Macrophages/DownsampleDP/Q4: AmCyan-A- , mScar-",99.7,57.4,45.5,137,308,121,286,78.6,140
+20240512_Exp2E_IL4Ra_24hr_M2.fcs,20240512,IL4Ra,24hr,IL-4+IL-10,"Macrophages/DownsampleDP/Q4: AmCyan-A- , mScar-",84.7,54.8,59.1,131,493,117,410,72,292
+20240512_Exp2E_IL4Ra_24hr_STm.fcs,20240512,IL4Ra,24hr,MOI10,"Macrophages/DownsampleDP/Q4: AmCyan-A- , mScar-",59.4,61,43.9,172,534,146,496,105,235
+Macrophages_IL4Ra_4hr_M0.fcs,20240127,IL4Ra,4hr,Untreated,"Macrophages/DownsampleDP/Q4: AmCyan-A- , mScar-",99.7,59.6,63.1,120,267,104,227,71.4,168
+Macrophages_IL4Ra_4hr_M2.fcs,20240127,IL4Ra,4hr,IL-4+IL-10,"Macrophages/DownsampleDP/Q4: AmCyan-A- , mScar-",96.5,59.2,86.4,121,338,106,224,71.8,292
+Macrophages_IL4Ra_4hr_STm.fcs,20240127,IL4Ra,4hr,MOI10,"Macrophages/DownsampleDP/Q4: AmCyan-A- , mScar-",92.2,68.7,48.6,147,368,119,332,101,179
+Macrophages_IL4Ra_24hr_M0.fcs,20240127,IL4Ra,24hr,Untreated,"Macrophages/DownsampleDP/Q4: AmCyan-A- , mScar-",99.9,61.8,54.2,108,313,94.2,282,67.1,170
+Macrophages_IL4Ra_24hr_M2.fcs,20240127,IL4Ra,24hr,IL-4+IL-10,"Macrophages/DownsampleDP/Q4: AmCyan-A- , mScar-",94.1,50.4,84.8,124,312,113,222,62.6,265
+Macrophages_IL4Ra_24hr_STm.fcs,20240127,IL4Ra,24hr,MOI10,"Macrophages/DownsampleDP/Q4: AmCyan-A- , mScar-",79.1,66.9,50.4,144,374,119,336,96.4,189
+20240501_Exp2E_IL4Ra_4hr_M0.fcs,20240501,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/STm+,0.062,14.2,37.7,562,750,538,732,79.9,283
+20240501_Exp2E_IL4Ra_4hr_M2.fcs,20240501,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/STm+,0.043,22.3,56.6,619,798,564,655,138,452
+20240501_Exp2E_IL4Ra_4hr_STm.fcs,20240501,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/STm+,13.8,133,54.6,1352,810,814,708,1797,442
+20240501_Exp2E_IL4Ra_24hr_M0.fcs,20240501,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/STm+,0.14,27.3,31.8,574,728,528,668,157,231
+20240501_Exp2E_IL4Ra_24hr_M2.fcs,20240501,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/STm+,0.26,31.1,163,592,912,545,628,184,1489
+20240501_Exp2E_IL4Ra_24hr_STm.fcs,20240501,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/STm+,27.1,126,104,1736,1509,1016,925,2193,1577
+20240512_Exp2E_IL4Ra_4hr_M0.fcs,20240512,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/STm+,0.24,14.1,31.8,568,799,547,761,80.3,254
+20240512_Exp2E_IL4Ra_4hr_M2.fcs,20240512,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/STm+,0.28,17.3,811,575,2389,556,827,99.5,19366
+20240512_Exp2E_IL4Ra_4hr_STm.fcs,20240512,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/STm+,30.1,101,43,1448,392,983,361,1467,168
+20240512_Exp2E_IL4Ra_24hr_M0.fcs,20240512,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/STm+,0.46,85,157,607,700,542,598,516,1103
+20240512_Exp2E_IL4Ra_24hr_M2.fcs,20240512,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/STm+,0.35,23.1,668,569,2589,536,774,132,17286
+20240512_Exp2E_IL4Ra_24hr_STm.fcs,20240512,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/STm+,40.8,106,90.5,3519,1875,2312,1111,3742,1696
+Macrophages_IL4Ra_4hr_M0.fcs,20240127,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/STm+,0.23,15.2,33.6,565,507,538,464,85.7,170
+Macrophages_IL4Ra_4hr_M2.fcs,20240127,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/STm+,0.23,20.2,70.1,572,652,533,466,115,457
+Macrophages_IL4Ra_4hr_STm.fcs,20240127,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/STm+,8.3,156,60.2,1840,391,816,342,2872,235
+Macrophages_IL4Ra_24hr_M0.fcs,20240127,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/STm+,0.1,15.7,32.2,568,553,542,545,89.3,178
+Macrophages_IL4Ra_24hr_M2.fcs,20240127,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/STm+,0.098,39.5,652,605,4995,544,550,239,32570
+Macrophages_IL4Ra_24hr_STm.fcs,20240127,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/STm+,21.2,130,261,3666,954,1936,512,4782,2494
+20240501_Exp2E_IL4Ra_4hr_M0.fcs,20240501,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/STm+/IL4Ra Above M0,0,0,0,0,0,0,0,0,0
+20240501_Exp2E_IL4Ra_4hr_M2.fcs,20240501,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/STm+/IL4Ra Above M0,7.14,5.1,2.95,519,2131,500,2086,26.5,62.8
+20240501_Exp2E_IL4Ra_4hr_STm.fcs,20240501,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/STm+/IL4Ra Above M0,4.18,0,25.1,1119,2017,740,1904,1449,507
+20240501_Exp2E_IL4Ra_24hr_M0.fcs,20240501,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/STm+/IL4Ra Above M0,0,0,0,0,0,0,0,0,0
+20240501_Exp2E_IL4Ra_24hr_M2.fcs,20240501,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/STm+/IL4Ra Above M0,8.33,0,121,739,3626,558,2224,530,4389
+20240501_Exp2E_IL4Ra_24hr_STm.fcs,20240501,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/STm+/IL4Ra Above M0,23.6,0,0,2582,3734,1751,3156,2867,1921
+20240512_Exp2E_IL4Ra_4hr_M0.fcs,20240512,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/STm+/IL4Ra Above M0,3.82,0,0,654,1537,575,1345,176,346
+20240512_Exp2E_IL4Ra_4hr_M2.fcs,20240512,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/STm+/IL4Ra Above M0,18.8,0,0,0,0,550,1550,136,44536
+20240512_Exp2E_IL4Ra_4hr_STm.fcs,20240512,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/STm+/IL4Ra Above M0,0.056,0,0,0,0,783,1312,595,108
+20240512_Exp2E_IL4Ra_24hr_M0.fcs,20240512,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/STm+/IL4Ra Above M0,2,174,126,1991,5339,603,1379,3456,6722
+20240512_Exp2E_IL4Ra_24hr_M2.fcs,20240512,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/STm+/IL4Ra Above M0,29.8,0,445,569,7046,530,2785,133,31362
+20240512_Exp2E_IL4Ra_24hr_STm.fcs,20240512,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/STm+/IL4Ra Above M0,45,0,50.9,4458,3268,3336,2928,4038,1662
+Macrophages_IL4Ra_4hr_M0.fcs,20240127,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/STm+/IL4Ra Above M0,0,0,0,0,0,0,0,0,0
+Macrophages_IL4Ra_4hr_M2.fcs,20240127,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/STm+/IL4Ra Above M0,8.05,0,0,617,1902,564,1888,184,280
+Macrophages_IL4Ra_4hr_STm.fcs,20240127,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/STm+/IL4Ra Above M0,0.37,109,0,4700,2304,1294,1888,5145,1370
+Macrophages_IL4Ra_24hr_M0.fcs,20240127,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/STm+/IL4Ra Above M0,0,0,0,0,0,0,0,0,0
+Macrophages_IL4Ra_24hr_M2.fcs,20240127,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/STm+/IL4Ra Above M0,17.2,57.1,301,708,25909,564,2193,405,78112
+Macrophages_IL4Ra_24hr_STm.fcs,20240127,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/STm+/IL4Ra Above M0,16.2,98.8,178,6485,3178,4405,2664,6408,5660
+20240501_Exp2E_IL4Ra_4hr_M0.fcs,20240501,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/STm+/IL4Ra Below M0,100,0,0,562,750,538,732,79.9,283
+20240501_Exp2E_IL4Ra_4hr_M2.fcs,20240501,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/STm+/IL4Ra Below M0,92.9,0,37.2,627,696,564,630,140,259
+20240501_Exp2E_IL4Ra_4hr_STm.fcs,20240501,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/STm+/IL4Ra Below M0,95.7,133,46.9,1363,757,818,687,1811,355
+20240501_Exp2E_IL4Ra_24hr_M0.fcs,20240501,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/STm+/IL4Ra Below M0,100,0,31.8,574,728,528,668,157,231
+20240501_Exp2E_IL4Ra_24hr_M2.fcs,20240501,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/STm+/IL4Ra Below M0,91.7,0,0,578,665,544,609,105,222
+20240501_Exp2E_IL4Ra_24hr_STm.fcs,20240501,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/STm+/IL4Ra Below M0,76.4,0,0,1475,822,877,770,1862,341
+20240512_Exp2E_IL4Ra_4hr_M0.fcs,20240512,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/STm+/IL4Ra Below M0,96.8,0,0,565,773,545,749,73,205
+20240512_Exp2E_IL4Ra_4hr_M2.fcs,20240512,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/STm+/IL4Ra Below M0,81.8,0,0,0,0,559,744,89.1,218
+20240512_Exp2E_IL4Ra_4hr_STm.fcs,20240512,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/STm+/IL4Ra Below M0,100,0,0,1448,391,983,361,1467,167
+20240512_Exp2E_IL4Ra_24hr_M0.fcs,20240512,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/STm+/IL4Ra Below M0,98,0,0,0,606,542,594,166,143
+20240512_Exp2E_IL4Ra_24hr_M2.fcs,20240512,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/STm+/IL4Ra Below M0,70.2,0,28.5,569,695,538,661,131,198
+20240512_Exp2E_IL4Ra_24hr_STm.fcs,20240512,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/STm+/IL4Ra Below M0,55.3,0,36.4,2752,735,1625,726,3286,268
+Macrophages_IL4Ra_4hr_M0.fcs,20240127,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/STm+/IL4Ra Below M0,100,0,0,0,507,538,464,85.7,170
+Macrophages_IL4Ra_4hr_M2.fcs,20240127,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/STm+/IL4Ra Below M0,91.9,0,0,568,542,533,462,108,267
+Macrophages_IL4Ra_4hr_STm.fcs,20240127,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/STm+/IL4Ra Below M0,99.6,156,48.9,1829,383,814,341,2856,187
+Macrophages_IL4Ra_24hr_M0.fcs,20240127,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/STm+/IL4Ra Below M0,100,15.7,32.2,568,553,542,545,89.3,178
+Macrophages_IL4Ra_24hr_M2.fcs,20240127,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/STm+/IL4Ra Below M0,82.8,32.1,49.4,584,654,539,519,187,323
+Macrophages_IL4Ra_24hr_STm.fcs,20240127,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/STm+/IL4Ra Below M0,83.8,134,52.9,3119,523,1657,453,4184,276
+20240501_Exp2E_IL4Ra_4hr_M0.fcs,20240501,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/STm-,99.9,0,59,115,466,101,410,66,275
+20240501_Exp2E_IL4Ra_4hr_M2.fcs,20240501,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/STm-,100,56.8,142,116,545,103,376,66,774
+20240501_Exp2E_IL4Ra_4hr_STm.fcs,20240501,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/STm-,86.1,0,55.9,152,687,123,594,103,384
+20240501_Exp2E_IL4Ra_24hr_M0.fcs,20240501,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/STm-,99.8,0,65,137,410,123,376,72.5,266
+20240501_Exp2E_IL4Ra_24hr_M2.fcs,20240501,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/STm-,99.7,0,0,148,592,135,393,72.3,715
+20240501_Exp2E_IL4Ra_24hr_STm.fcs,20240501,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/STm-,72.8,0,0,0,631,163,539,109,722
+20240512_Exp2E_IL4Ra_4hr_M0.fcs,20240512,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/STm-,99.7,0,0,127,382,111,345,72.9,202
+20240512_Exp2E_IL4Ra_4hr_M2.fcs,20240512,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/STm-,99.7,0,0,0,0,111,377,73.5,1085
+20240512_Exp2E_IL4Ra_4hr_STm.fcs,20240512,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/STm-,69.8,59.9,0,0,357,161,331,112,157
+20240512_Exp2E_IL4Ra_24hr_M0.fcs,20240512,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/STm-,99.5,0,0,136,308,121,286,77.4,143
+20240512_Exp2E_IL4Ra_24hr_M2.fcs,20240512,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/STm-,99.6,0,125,136,835,122,460,72.6,1042
+20240512_Exp2E_IL4Ra_24hr_STm.fcs,20240512,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/STm-,59.2,0,0,169,546,146,498,100,297
+Macrophages_IL4Ra_4hr_M0.fcs,20240127,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/STm-,99.8,0,0,120,269,104,227,70.8,326
+Macrophages_IL4Ra_4hr_M2.fcs,20240127,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/STm-,99.8,58.7,111,0,392,107,231,71.9,435
+Macrophages_IL4Ra_4hr_STm.fcs,20240127,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/STm-,91.7,67,253,144,374,118,332,96.8,947
+Macrophages_IL4Ra_24hr_M0.fcs,20240127,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/STm-,99.9,61.7,60.7,108,314,94.2,282,66.9,190
+Macrophages_IL4Ra_24hr_M2.fcs,20240127,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/STm-,99.9,50.3,164,126,433,114,231,63.3,711
+Macrophages_IL4Ra_24hr_STm.fcs,20240127,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/STm-,78.8,64.8,55.7,142,379,118,336,91.8,211
+20240501_Exp2E_IL4Ra_4hr_M0.fcs,20240501,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/STm-/IL4Ra Above M0,0.12,0,105,247,2561,243,1841,81.8,2695
+20240501_Exp2E_IL4Ra_4hr_M2.fcs,20240501,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/STm-/IL4Ra Above M0,3.85,0,129,179,2355,172,2081,76.8,3042
+20240501_Exp2E_IL4Ra_4hr_STm.fcs,20240501,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/STm-/IL4Ra Above M0,2.06,0,33,256,2033,246,1909,88.3,672
+20240501_Exp2E_IL4Ra_24hr_M0.fcs,20240501,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/STm-/IL4Ra Above M0,0.018,0,0,200,10088,189,5425,90.6,10823
+20240501_Exp2E_IL4Ra_24hr_M2.fcs,20240501,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/STm-/IL4Ra Above M0,5.73,0,0,176,2951,166,2527,72.9,1327
+20240501_Exp2E_IL4Ra_24hr_STm.fcs,20240501,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/STm-/IL4Ra Above M0,2.27,0,0,0,2461,240,2012,109,3880
+20240512_Exp2E_IL4Ra_4hr_M0.fcs,20240512,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/STm-/IL4Ra Above M0,0.15,0,0,0,0,269,1364,81.4,1693
+20240512_Exp2E_IL4Ra_4hr_M2.fcs,20240512,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/STm-/IL4Ra Above M0,4.89,0,0,0,0,199,1559,79.7,4585
+20240512_Exp2E_IL4Ra_4hr_STm.fcs,20240512,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/STm-/IL4Ra Above M0,0.057,40.4,0,0,1662,272,1422,109,606
+20240512_Exp2E_IL4Ra_24hr_M0.fcs,20240512,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/STm-/IL4Ra Above M0,0.023,0,0,165,2063,176,1680,94.2,1248
+20240512_Exp2E_IL4Ra_24hr_M2.fcs,20240512,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/STm-/IL4Ra Above M0,17.5,0,58.5,162,2570,149,2163,74.6,1504
+20240512_Exp2E_IL4Ra_24hr_STm.fcs,20240512,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/STm-/IL4Ra Above M0,1.47,0,0,299,1844,290,1487,103,963
+Macrophages_IL4Ra_4hr_M0.fcs,20240127,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/STm-/IL4Ra Above M0,0.1,0,0,0,3149,162,1648,74.3,8265
+Macrophages_IL4Ra_4hr_M2.fcs,20240127,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/STm-/IL4Ra Above M0,3.3,0,38.7,0,1987,158,1811,80.3,769
+Macrophages_IL4Ra_4hr_STm.fcs,20240127,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/STm-/IL4Ra Above M0,0.14,46.5,491,197,5014,194,1727,91.7,24638
+Macrophages_IL4Ra_24hr_M0.fcs,20240127,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/STm-/IL4Ra Above M0,0.032,41.2,93.9,249,3724,275,1883,103,3496
+Macrophages_IL4Ra_24hr_M2.fcs,20240127,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/STm-/IL4Ra Above M0,5.84,46.4,78.6,154,2382,142,2086,71.3,1871
+Macrophages_IL4Ra_24hr_STm.fcs,20240127,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/STm-/IL4Ra Above M0,0.31,43.1,29.8,224,1974,203,1791,96.3,589
+20240501_Exp2E_IL4Ra_4hr_M0.fcs,20240501,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/STm-/IL4Ra Below M0,99.9,0,53.7,115,463,101,409,65.8,249
+20240501_Exp2E_IL4Ra_4hr_M2.fcs,20240501,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/STm-/IL4Ra Below M0,96.1,0,72.3,114,472,101,362,64.3,341
+20240501_Exp2E_IL4Ra_4hr_STm.fcs,20240501,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/STm-/IL4Ra Below M0,97.9,0,48.5,149,658,121,586,102,319
+20240501_Exp2E_IL4Ra_24hr_M0.fcs,20240501,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/STm-/IL4Ra Below M0,100,0,0,137,408,123,376,72.5,183
+20240501_Exp2E_IL4Ra_24hr_M2.fcs,20240501,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/STm-/IL4Ra Below M0,94.3,0,0,146,449,133,379,71.9,276
+20240501_Exp2E_IL4Ra_24hr_STm.fcs,20240501,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/STm-/IL4Ra Below M0,97.7,0,0,0,588,161,532,108,325
+20240512_Exp2E_IL4Ra_4hr_M0.fcs,20240512,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/STm-/IL4Ra Below M0,99.9,0,0,0,0,111,344,72.7,185
+20240512_Exp2E_IL4Ra_4hr_M2.fcs,20240512,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/STm-/IL4Ra Below M0,95.3,57.8,0,0,0,109,363,71,262
+20240512_Exp2E_IL4Ra_4hr_STm.fcs,20240512,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/STm-/IL4Ra Below M0,99.9,0,0,187,357,161,331,112,154
+20240512_Exp2E_IL4Ra_24hr_M0.fcs,20240512,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/STm-/IL4Ra Below M0,100,0,0,136,307,121,286,77.4,139
+20240512_Exp2E_IL4Ra_24hr_M2.fcs,20240512,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/STm-/IL4Ra Below M0,82.7,0,54.5,130,469,117,403,70.9,255
+20240512_Exp2E_IL4Ra_24hr_STm.fcs,20240512,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/STm-/IL4Ra Below M0,98.6,0,0,167,527,144,493,98.6,225
+Macrophages_IL4Ra_4hr_M0.fcs,20240127,IL4Ra,4hr,Untreated,Macrophages/DownsampleDP/STm-/IL4Ra Below M0,99.9,0,0,0,266,104,227,70.8,168
+Macrophages_IL4Ra_4hr_M2.fcs,20240127,IL4Ra,4hr,IL-4+IL-10,Macrophages/DownsampleDP/STm-/IL4Ra Below M0,96.7,58.7,86.4,121,338,106,224,71,292
+Macrophages_IL4Ra_4hr_STm.fcs,20240127,IL4Ra,4hr,MOI10,Macrophages/DownsampleDP/STm-/IL4Ra Below M0,99.9,67,48.7,144,367,118,332,96.8,179
+Macrophages_IL4Ra_24hr_M0.fcs,20240127,IL4Ra,24hr,Untreated,Macrophages/DownsampleDP/STm-/IL4Ra Below M0,100,61.7,54.2,108,313,94.2,282,66.8,169
+Macrophages_IL4Ra_24hr_M2.fcs,20240127,IL4Ra,24hr,IL-4+IL-10,Macrophages/DownsampleDP/STm-/IL4Ra Below M0,94.2,50.3,84.8,124,312,113,222,62.3,265
+Macrophages_IL4Ra_24hr_STm.fcs,20240127,IL4Ra,24hr,MOI10,Macrophages/DownsampleDP/STm-/IL4Ra Below M0,99.7,64.8,50.4,142,374,118,336,91.7,188
